@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Anthony | Personal PR</title>
+  <meta name="description" content="Anthony – quick personal PR site: student in Osaka, bilingual, IT‑minded, builder." />
+  <meta property="og:title" content="Anthony | Personal PR" />
+  <meta property="og:description" content="Quick portfolio and self‑PR." />
+  <meta property="og:type" content="website" />
+  <meta name="theme-color" content="#0ea5e9" />
+  <style>
+    :root {
+      --bg: #0b0c0f;
+      --fg: #e5e7eb;
+      --muted: #9ca3af;
+      --card: #111318;
+      --border: #1f2430;
+      --accent: #22d3ee;
+      --accent-2: #60a5fa;
+    }
+    @media (prefers-color-scheme: light) {
+      :root { --bg:#f9fafb; --fg:#0b0c0f; --muted:#6b7280; --card:#ffffff; --border:#e5e7eb; }
+    }
+    * { box-sizing: border-box; }
+    html,body { margin:0; padding:0; background: var(--bg); color: var(--fg); font: 16px/1.6 system-ui, -apple-system, Segoe UI, Roboto, Inter, Arial, Noto Sans, "Apple Color Emoji","Segoe UI Emoji"; }
+    a { color: var(--accent-2); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .wrap { max-width: 980px; margin: 0 auto; padding: 24px; }
+    header { position: sticky; top:0; backdrop-filter: blur(10px); background: color-mix(in oklab, var(--bg) 80%, transparent); border-bottom:1px solid var(--border); z-index:10; }
+    .nav { display:flex; align-items:center; justify-content:space-between; gap:16px; }
+    .nav a { padding: 10px 12px; border-radius: 10px; }
+    .brand { display:flex; align-items:center; gap:12px; font-weight:700; letter-spacing:0.2px; }
+    .logo { width:36px; height:36px; border-radius:12px; display:grid; place-items:center; background: linear-gradient(135deg, var(--accent), var(--accent-2)); color:#0b0c0f; font-weight:800; }
+
+    .hero { padding: 64px 0 24px; display:grid; gap:18px; }
+    .kicker { color: var(--muted); font-weight:600; text-transform: uppercase; letter-spacing: 0.12em; font-size: 12px; }
+    h1 { font-size: clamp(28px, 6vw, 52px); line-height: 1.1; margin:0; }
+    .lead { color: var(--muted); font-size: clamp(16px, 2.5vw, 18px); max-width: 68ch; }
+    .cta { display:flex; gap:12px; flex-wrap:wrap; margin-top:8px; }
+    .btn { display:inline-flex; align-items:center; gap:8px; padding:10px 14px; border-radius:12px; border:1px solid var(--border); background: var(--card); color: var(--fg); font-weight:600; }
+    .btn.primary { background: linear-gradient(135deg, var(--accent), var(--accent-2)); color:#0b0c0f; border: none; }
+
+    .grid { display:grid; grid-template-columns: repeat(12, 1fr); gap:16px; }
+    .card { grid-column: span 12; background: var(--card); border:1px solid var(--border); border-radius: 16px; padding:20px; }
+    @media (min-width: 800px) {
+      .card.split { display:grid; grid-template-columns: 3fr 2fr; }
+      .span-6 { grid-column: span 6; }
+      .span-4 { grid-column: span 4; }
+    }
+    h2 { font-size: 22px; margin: 0 0 8px; }
+    h3 { font-size: 16px; margin: 0 0 4px; }
+    .muted { color: var(--muted); }
+    ul.tags { list-style:none; padding:0; margin:12px 0 0; display:flex; flex-wrap:wrap; gap:8px; }
+    ul.tags li { padding:6px 10px; border:1px solid var(--border); border-radius:999px; background: color-mix(in oklab, var(--card) 80%, transparent); font-size: 13px; }
+    .list { display:grid; gap:12px; padding:0; margin:0; list-style:none; }
+    .item { padding:14px; border:1px dashed var(--border); border-radius:12px; background: color-mix(in oklab, var(--card) 86%, transparent); }
+    .footer { padding: 28px 0 60px; color: var(--muted); font-size:14px; }
+    .pill { font-size:12px; padding:4px 8px; border-radius:999px; border:1px solid var(--border); }
+    .right { text-align:right; }
+    .flex { display:flex; align-items:center; gap:8px; }
+    .space { height: 10px; }
+    .sr-only { position:absolute; width:1px; height:1px; padding:0; margin:-1px; overflow:hidden; clip:rect(0,0,0,0); border:0; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap nav">
+      <div class="brand"><div class="logo" aria-hidden>AN</div><span>Anthony</span></div>
+      <nav class="flex" aria-label="Primary">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+        <button id="mode" class="btn" style="margin-left:8px">Toggle theme</button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="hero">
+      <p class="kicker">SELF‑PR</p>
+      <h1>Builder mind. Bilingual. Osaka‑based student aiming for N1.</h1>
+      <p class="lead">
+        <!-- EDIT: Short intro -->
+        I tinker with servers and code (C/Java), build PCs, and keep things pragmatic. High‑school days I ran a tiny PC parts shop; now I’m studying in Japan and shipping projects.
+      </p>
+      <div class="cta">
+        <a class="btn primary" href="#contact">Contact</a>
+        <a class="btn" href="https://github.com/USERNAME" target="_blank" rel="noopener">GitHub</a>
+        <span class="pill">Open to internships</span>
+      </div>
+    </section>
+
+    <div class="space"></div>
+
+    <section id="about" class="grid">
+      <article class="card split">
+        <div>
+          <h2>About</h2>
+          <p class="muted">Quick snapshot you can skim in ten seconds.</p>
+          <ul class="list">
+            <li class="item">From Myanmar ➜ living in Osaka. Comfortable in English & Japanese (JLPT N2; aiming N1).</li>
+            <li class="item">Built a small PC parts business in high school; hands‑on with hardware, OS installs, and troubleshooting.</li>
+            <li class="item">College projects: Linux home server with Apache/MySQL/PHP/WordPress; basic networking (firewall, DDNS, SSL).</li>
+            <li class="item">Selected for JP–MM culture exchange (Kakehashi). Curious, reliable, quick to learn.</li>
+          </ul>
+        </div>
+        <aside>
+          <h3>Now</h3>
+          <p class="muted">What I’m focusing on this term.</p>
+          <ul class="list">
+            <li class="item">Solidifying C & Java foundations (data structures, I/O, CLI tools).</li>
+            <li class="item">Publishing small utilities and write‑ups on GitHub Pages (this site 😉).</li>
+            <li class="item">Training routine + sleep discipline. Consistency > hype.</li>
+          </ul>
+        </aside>
+      </article>
+    </section>
+
+    <div class="space"></div>
+
+    <section id="skills" class="grid">
+      <article class="card">
+        <h2>Skills</h2>
+        <ul class="tags">
+          <li>C (basics)</li>
+          <li>Java (basics)</li>
+          <li>Linux</li>
+          <li>Networking</li>
+          <li>WordPress</li>
+          <li>PC Building</li>
+          <li>Git/GitHub</li>
+          <li>English / Japanese</li>
+        </ul>
+      </article>
+      <article class="card span-6">
+        <h2>Strengths</h2>
+        <ul class="list">
+          <li class="item">Learn fast under pressure; ask clear questions.</li>
+          <li class="item">Bias to build: from idea → working demo.</li>
+          <li class="item">Respect for reliability and simple architectures.</li>
+        </ul>
+      </article>
+      <article class="card span-6">
+        <h2>What I’m looking for</h2>
+        <ul class="list">
+          <li class="item">Internships / part‑time roles where I can support IT ops or simple dev tasks and grow.</li>
+          <li class="item">Mentorship on production workflows and code reviews.</li>
+        </ul>
+      </article>
+    </section>
+
+    <div class="space"></div>
+
+    <section id="projects" class="grid">
+      <article class="card span-4">
+        <h2>Project: Home Server</h2>
+        <p class="muted">LAMP stack on Linux box with WordPress, UFW, DDNS, Let’s Encrypt.</p>
+        <p><strong>Role:</strong> solo • <strong>Stack:</strong> Linux, Apache, MySQL, PHP</p>
+        <p><a href="#" aria-disabled="true">Repo (private / coming soon)</a></p>
+      </article>
+      <article class="card span-4">
+        <h2>Project: PC Build Helper</h2>
+        <p class="muted">Simple checklist + part picker spreadsheet from my shop days.</p>
+        <p><strong>Role:</strong> solo • <strong>Stack:</strong> Google Sheets + docs</p>
+        <p><a href="#" aria-disabled="true">Docs</a></p>
+      </article>
+      <article class="card span-4">
+        <h2>Project: CLI Study Tools</h2>
+        <p class="muted">Tiny C/Java programs for parsing text, quick conversions, and timers.</p>
+        <p><strong>Role:</strong> solo • <strong>Stack:</strong> C, Java</p>
+        <p><a href="https://github.com/USERNAME?tab=repositories">GitHub Repos</a></p>
+      </article>
+    </section>
+
+    <div class="space"></div>
+
+    <section class="grid">
+      <article class="card">
+        <h2>Highlights</h2>
+        <ul class="list">
+          <li class="item"><strong>Kakehashi participant</strong> – Japan/Myanmar cultural exchange alumni.</li>
+          <li class="item"><strong>Micro‑business</strong> – built & sold PCs; customer setup + support.</li>
+          <li class="item"><strong>JLPT</strong> – N2 cleared; on the path to N1.</li>
+        </ul>
+      </article>
+    </section>
+
+    <div class="space"></div>
+
+    <section id="contact" class="grid">
+      <article class="card">
+        <h2>Contact</h2>
+        <p class="muted">Email is best. I reply clearly and keep it short.</p>
+        <div class="flex" style="flex-wrap:wrap; gap:10px;">
+          <button class="btn" id="copyEmail">Copy email</button>
+          <a class="btn" href="mailto:your.name@example.com">your.name@example.com</a>
+          <a class="btn" href="https://github.com/USERNAME" target="_blank" rel="noopener">GitHub</a>
+          <a class="btn" href="https://www.linkedin.com/in/USERNAME" target="_blank" rel="noopener">LinkedIn</a>
+        </div>
+      </article>
+    </section>
+
+    <footer class="wrap footer">
+      <div class="right">© <span id="year"></span> Anthony. Built with plain HTML/CSS.</div>
+    </footer>
+  </main>
+
+  <script>
+    // Year
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // Theme toggle: flip light/dark by swapping a class on <html>
+    const btn = document.getElementById('mode');
+    btn.addEventListener('click', () => {
+      const dark = document.documentElement.dataset.theme !== 'light';
+      document.documentElement.dataset.theme = dark ? 'light' : 'dark';
+    });
+
+    // Copy email
+    const email = 'your.name@example.com'; // EDIT
+    document.getElementById('copyEmail').addEventListener('click', async () => {
+      try { await navigator.clipboard.writeText(email); btnFlash('Email copied'); } 
+      catch { btnFlash('Copy failed'); }
+    });
+    function btnFlash(text){
+      const el = document.createElement('div');
+      el.textContent = text;
+      el.style.position='fixed'; el.style.bottom='20px'; el.style.left='50%'; el.style.transform='translateX(-50%)';
+      el.style.padding='8px 12px'; el.style.border='1px solid var(--border)'; el.style.borderRadius='10px'; el.style.background='var(--card)'; el.style.color='var(--fg)';
+      document.body.appendChild(el);
+      setTimeout(()=>{ el.remove(); }, 1100);
+    }
+  </script>
+</body>
+</html>
